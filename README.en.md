@@ -61,10 +61,10 @@
 ### Option 2: Clone Directly into Antigravity Plugins Directory
 ```bash
 # macOS / Linux
-git clone https://github.com/<your-username>/starlight-gemini-theme.git ~/.gemini/config/plugins/starlight-gemini-theme
+git clone https://github.com/Range12138-L/starlight-gemini-theme.git ~/.gemini/config/plugins/starlight-gemini-theme
 
 # Windows PowerShell
-git clone https://github.com/<your-username>/starlight-gemini-theme.git "$env:USERPROFILE\.gemini\config\plugins\starlight-gemini-theme"
+git clone https://github.com/Range12138-L/starlight-gemini-theme.git "$env:USERPROFILE\.gemini\config\plugins\starlight-gemini-theme"
 ```
 
 ### Activation

@@ -69,10 +69,10 @@
 将整个仓库目录直接放到 Antigravity 全局插件目录即可：
 ```bash
 # macOS / Linux
-git clone https://github.com/<你的用户名>/starlight-gemini-theme.git ~/.gemini/config/plugins/starlight-gemini-theme
+git clone https://github.com/Range12138-L/starlight-gemini-theme.git ~/.gemini/config/plugins/starlight-gemini-theme
 
 # Windows PowerShell
-git clone https://github.com/<你的用户名>/starlight-gemini-theme.git "$env:USERPROFILE\.gemini\config\plugins\starlight-gemini-theme"
+git clone https://github.com/Range12138-L/starlight-gemini-theme.git "$env:USERPROFILE\.gemini\config\plugins\starlight-gemini-theme"
 ```
 
 ### 启用主题与动效

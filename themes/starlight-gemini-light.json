@@ -1,0 +1,62 @@
+{
+  "id": "starlight-gemini-light",
+  "label": "星穹晨雾 · Starlight Gemini",
+  "mode": "light",
+  "seeds": {
+    "background": "#F6F8FE",
+    "foreground": "#1E2235",
+    "primary": "#4D6BFE",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#6D4EC9",
+    "sidebar": "#D8DFFA",
+    "sidebarStrong": "#D0D8F8",
+    "card": "#FCFDFE",
+    "cardStrong": "#FFFFFF",
+    "homeGlow": "#7E94FF34",
+    "border": "#5D6EC816",
+    "borderStrong": "#5D6EC830",
+    "cardBorder": "#4D6BFE24",
+    "cardBorderStrong": "#4D6BFE40",
+    "link": "#3B62E6",
+    "success": "#147D59",
+    "warning": "#A65E08",
+    "error": "#C73254"
+  },
+  "syntax": {
+    "comment": "#66708E",
+    "punctuation": "#5A6482",
+    "property": "#BD3562",
+    "deleted": "#C73254",
+    "inserted": "#147D59",
+    "tag": "#BD3562",
+    "constant": "#B55D12",
+    "number": "#B55D12",
+    "string": "#1E7F5C",
+    "attrName": "#2E62C6",
+    "builtin": "#6D4EC9",
+    "operator": "#7A54A8",
+    "variable": "#1E2235",
+    "attrValue": "#1E7F5C",
+    "keyword": "#6D4EC9",
+    "function": "#2E62C6",
+    "className": "#9E4691",
+    "regex": "#B55D12"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/wallpapers/home-starlight.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/wallpapers/chat-starlight.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/wallpapers/chat-column-veil.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

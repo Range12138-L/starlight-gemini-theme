@@ -1,0 +1,322 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <style>
+      /* Every animated star sits at local (0,0) inside a translated group:
+         scale() expands strictly around the star's OWN center -> VIVID ALIVE TWINKLE, ZERO FLYING! */
+      @keyframes twVividA {
+        0%, 100% { opacity: 0.22; transform: scale(0.72); }
+        45%      { opacity: 1.00; transform: scale(1.22); }
+        60%      { opacity: 0.72; transform: scale(0.98); }
+      }
+      @keyframes twVividB {
+        0%, 100% { opacity: 0.96; transform: scale(1.18); }
+        50%      { opacity: 0.18; transform: scale(0.68); }
+      }
+      @keyframes twVividC {
+        0%, 100% { opacity: 0.30; transform: scale(0.76); }
+        52%      { opacity: 1.00; transform: scale(1.26); }
+      }
+      @keyframes twGlint {
+        0%, 100% { opacity: 0.10; transform: rotate(45deg) scale(0.50); }
+        50%      { opacity: 0.92; transform: rotate(45deg) scale(1.15); }
+      }
+      @keyframes twHalo {
+        0%, 100% { opacity: 0.18; transform: scale(0.84); }
+        50%      { opacity: 0.68; transform: scale(1.18); }
+      }
+      .t1 { animation: twVividA 2.9s ease-in-out infinite; }
+      .t2 { animation: twVividB 3.6s ease-in-out infinite; }
+      .t3 { animation: twVividC 4.2s ease-in-out 0.7s infinite; }
+      .t4 { animation: twVividA 3.3s ease-in-out 1.4s infinite; }
+      .t5 { animation: twVividB 4.7s ease-in-out 0.9s infinite; }
+      .tg { animation: twGlint  3.4s ease-in-out 0.4s infinite; }
+      .th { animation: twHalo   3.8s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .t1, .t2, .t3, .t4, .t5, .tg, .th { animation: none; }
+      }
+    </style>
+
+    <!-- Rich, lush pastel twilight-aurora base matching sidebar (#D8DFFA) at far edge -> pure #F6F8FE center -->
+    <linearGradient id="sky-base" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#CFD7FA" />
+      <stop offset="6%"   stop-color="#D6DCFB" />
+      <stop offset="14%"  stop-color="#E0E2FC" />
+      <stop offset="23%"  stop-color="#ECECFD" />
+      <stop offset="33%"  stop-color="#F4F5FE" />
+      <stop offset="50%"  stop-color="#F7F9FE" />
+      <stop offset="67%"  stop-color="#F4F5FE" />
+      <stop offset="77%"  stop-color="#EAEBFD" />
+      <stop offset="86%"  stop-color="#DCE1FC" />
+      <stop offset="94%"  stop-color="#D1DBFB" />
+      <stop offset="100%" stop-color="#C8D6FA" />
+    </linearGradient>
+
+    <!-- Rich multi-layered pastel aurora watercolor washes (Periwinkle, Sky Blue, Orchid-Rose, Mint-Aqua, Champagne) -->
+    <radialGradient id="neb-l1" cx="4%" cy="14%" r="36%">
+      <stop offset="0%" stop-color="#7B93FF" stop-opacity="0.40" />
+      <stop offset="48%" stop-color="#A58CFA" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#F6F8FE" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="neb-l2" cx="14%" cy="44%" r="32%">
+      <stop offset="0%" stop-color="#F4A3CE" stop-opacity="0.30" />
+      <stop offset="48%" stop-color="#C59DFB" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#F6F8FE" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="neb-l3" cx="6%" cy="74%" r="34%">
+      <stop offset="0%" stop-color="#60D9C8" stop-opacity="0.30" />
+      <stop offset="48%" stop-color="#79B4FF" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#F6F8FE" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="neb-l4" cx="16%" cy="95%" r="28%">
+      <stop offset="0%" stop-color="#FAD48B" stop-opacity="0.28" />
+      <stop offset="52%" stop-color="#F5A9CC" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#F6F8FE" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="neb-r1" cx="96%" cy="16%" r="36%">
+      <stop offset="0%" stop-color="#5EB8FF" stop-opacity="0.38" />
+      <stop offset="48%" stop-color="#6BDCC8" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#F6F8FE" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="neb-r2" cx="87%" cy="48%" r="32%">
+      <stop offset="0%" stop-color="#B58CFA" stop-opacity="0.32" />
+      <stop offset="48%" stop-color="#F49EC8" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#F6F8FE" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="neb-r3" cx="95%" cy="80%" r="34%">
+      <stop offset="0%" stop-color="#FAD082" stop-opacity="0.30" />
+      <stop offset="48%" stop-color="#8A9CFF" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#F6F8FE" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Soft Milky Way watercolor cloud ribbons -->
+    <filter id="mw-blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="28" />
+    </filter>
+    <!-- Soft feathered glow for whispered constellation filaments -->
+    <filter id="line-soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.2" />
+    </filter>
+
+    <!-- Multi-color Gemini Jewel Star Gradients -->
+    <linearGradient id="st-blue"  x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#64CCFF" /><stop offset="100%" stop-color="#3366F5" /></linearGradient>
+    <linearGradient id="st-gold"  x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFE898" /><stop offset="55%" stop-color="#F5AF1C" /><stop offset="100%" stop-color="#D47E12" /></linearGradient>
+    <linearGradient id="st-rose"  x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFA6C8" /><stop offset="55%" stop-color="#F04E80" /><stop offset="100%" stop-color="#C63574" /></linearGradient>
+    <linearGradient id="st-mint"  x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#76F2D6" /><stop offset="55%" stop-color="#19B596" /><stop offset="100%" stop-color="#1C84C6" /></linearGradient>
+    <linearGradient id="st-prism" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#48BCFF" /><stop offset="48%" stop-color="#7C68FF" /><stop offset="100%" stop-color="#F268A0" /></linearGradient>
+
+    <radialGradient id="bl-blue" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#4285F4" stop-opacity="0.56" /><stop offset="100%" stop-color="#4285F4" stop-opacity="0" /></radialGradient>
+    <radialGradient id="bl-gold" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#FBBC05" stop-opacity="0.60" /><stop offset="100%" stop-color="#FBBC05" stop-opacity="0" /></radialGradient>
+    <radialGradient id="bl-rose" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#F04E80" stop-opacity="0.52" /><stop offset="100%" stop-color="#F04E80" stop-opacity="0" /></radialGradient>
+    <radialGradient id="bl-mint" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#1EC4A4" stop-opacity="0.54" /><stop offset="100%" stop-color="#1EC4A4" stop-opacity="0" /></radialGradient>
+
+    <!-- Ultra-wide smooth fade masks (dissolve long before center reading area) -->
+    <linearGradient id="mask-l" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#FFFFFF" stop-opacity="1.00" />
+      <stop offset="36%"  stop-color="#FFFFFF" stop-opacity="0.94" />
+      <stop offset="62%"  stop-color="#FFFFFF" stop-opacity="0.56" />
+      <stop offset="84%"  stop-color="#FFFFFF" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.00" />
+    </linearGradient>
+    <linearGradient id="mask-r" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0%"   stop-color="#FFFFFF" stop-opacity="1.00" />
+      <stop offset="36%"  stop-color="#FFFFFF" stop-opacity="0.94" />
+      <stop offset="62%"  stop-color="#FFFFFF" stop-opacity="0.56" />
+      <stop offset="84%"  stop-color="#FFFFFF" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.00" />
+    </linearGradient>
+    <mask id="wing-mask-l"><rect x="0" y="0" width="680" height="1080" fill="url(#mask-l)" /></mask>
+    <mask id="wing-mask-r"><rect x="1240" y="0" width="680" height="1080" fill="url(#mask-r)" /></mask>
+
+    <!-- Centered (0,0) star shapes for rock-solid in-place twinkle -->
+    <g id="hero-shape">
+      <path d="M0 -16 Q2.3 -2.3 16 0 Q2.3 2.3 0 16 Q-2.3 2.3 -16 0 Q-2.3 -2.3 0 -16 Z" />
+      <circle cx="0" cy="0" r="3" fill="#FFFFFF" opacity="0.96" />
+    </g>
+    <g id="med-shape">
+      <path d="M0 -10.5 Q1.5 -1.5 10.5 0 Q1.5 1.5 0 10.5 Q-1.5 1.5 -10.5 0 Q-1.5 -1.5 0 -10.5 Z" />
+      <circle cx="0" cy="0" r="1.9" fill="#FFFFFF" opacity="0.94" />
+    </g>
+    <g id="sm-shape">
+      <path d="M0 -6.2 Q0.9 -0.9 6.2 0 Q0.9 0.9 0 6.2 Q-0.9 0.9 -6.2 0 Q-0.9 -0.9 0 -6.2 Z" />
+      <circle cx="0" cy="0" r="1.1" fill="#FFFFFF" opacity="0.92" />
+    </g>
+    <path id="glint-x" d="M0 -10 Q0.8 -0.8 10 0 Q0.8 0.8 0 10 Q-0.8 0.8 -10 0 Q-0.8 -0.8 0 -10 Z" fill="#FFFFFF" />
+  </defs>
+
+  <!-- Rich pastel twilight aurora base -->
+  <rect width="1920" height="1080" fill="url(#sky-base)" />
+  <rect width="1920" height="1080" fill="url(#neb-l1)" />
+  <rect width="1920" height="1080" fill="url(#neb-l2)" />
+  <rect width="1920" height="1080" fill="url(#neb-l3)" />
+  <rect width="1920" height="1080" fill="url(#neb-l4)" />
+  <rect width="1920" height="1080" fill="url(#neb-r1)" />
+  <rect width="1920" height="1080" fill="url(#neb-r2)" />
+  <rect width="1920" height="1080" fill="url(#neb-r3)" />
+
+  <!-- ==================== LEFT STARRY WING ==================== -->
+  <g mask="url(#wing-mask-l)">
+    <!-- Soft luminous Milky Way nebula wisps -->
+    <g filter="url(#mw-blur)" opacity="0.46">
+      <ellipse cx="140" cy="240" rx="210" ry="95" transform="rotate(-28 140 240)" fill="#9CA8FF" />
+      <ellipse cx="260" cy="520" rx="230" ry="85" transform="rotate(-34 260 520)" fill="#F3B2DA" />
+      <ellipse cx="160" cy="830" rx="220" ry="90" transform="rotate(-22 160 830)" fill="#7ADFD2" />
+      <ellipse cx="320" cy="960" rx="180" ry="70" transform="rotate(-14 320 960)" fill="#FBE0A8" />
+    </g>
+
+    <!-- Subtle celestial observatory arcs -->
+    <g fill="none" stroke="#5B6CD0">
+      <circle cx="-80" cy="540" r="460" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="3 7" />
+      <circle cx="-80" cy="540" r="565" stroke-opacity="0.10" stroke-width="0.9" />
+    </g>
+
+    <!-- Gemini Constellation — Soft Feathered Starlight Filaments (whisper-subtle!) -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <g filter="url(#line-soft)" stroke="#7B90F2" stroke-opacity="0.22" stroke-width="2.6">
+        <polyline points="86,232 178,168 258,252 228,374 166,478 104,558" />
+        <polyline points="178,168 302,190 364,298 330,428 280,534 226,620" />
+        <line x1="258" y1="252" x2="364" y2="298" />
+        <line x1="228" y1="374" x2="330" y2="428" />
+        <line x1="364" y1="298" x2="438" y2="258" />
+      </g>
+      <g stroke="#687CE2" stroke-opacity="0.22" stroke-width="0.85">
+        <polyline points="86,232 178,168 258,252 228,374 166,478 104,558" />
+        <polyline points="178,168 302,190 364,298 330,428 280,534 226,620" />
+        <line x1="228" y1="374" x2="330" y2="428" />
+        <line x1="364" y1="298" x2="438" y2="258" />
+      </g>
+      <line x1="258" y1="252" x2="364" y2="298" stroke="#D49A3E" stroke-opacity="0.22" stroke-width="0.85" stroke-dasharray="2 5" />
+      <circle cx="178" cy="168" r="11" stroke="#4285F4" stroke-opacity="0.20" stroke-width="0.8" />
+      <circle cx="302" cy="190" r="11" stroke="#E8A225" stroke-opacity="0.22" stroke-width="0.8" />
+    </g>
+
+    <!-- Cassiopeia Constellation — Soft Feathered Starlight Filaments -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <polyline filter="url(#line-soft)" points="82,776 164,856 260,798 350,882 442,812" stroke="#8A7CF0" stroke-opacity="0.22" stroke-width="2.6" />
+      <polyline points="82,776 164,856 260,798 350,882 442,812" stroke="#687CE2" stroke-opacity="0.21" stroke-width="0.85" />
+      <line x1="164" y1="856" x2="124" y2="968" stroke="#1FB59A" stroke-opacity="0.18" stroke-width="0.85" stroke-dasharray="2 5" />
+      <circle cx="260" cy="798" r="10" stroke="#1EB89A" stroke-opacity="0.20" stroke-width="0.8" />
+    </g>
+
+    <!-- VIVID IN-PLACE TWINKLING MULTI-COLOR STARS (Every star translated cleanly to center (0,0)!) -->
+    <g transform="translate(178,168)"><circle r="34" fill="url(#bl-blue)" class="th" /><use href="#glint-x" class="tg" /><use href="#hero-shape" fill="url(#st-blue)" class="t1" /></g>
+    <g transform="translate(302,190)"><circle r="34" fill="url(#bl-gold)" class="th" /><use href="#glint-x" class="tg" /><use href="#hero-shape" fill="url(#st-gold)" class="t2" /></g>
+    <g transform="translate(228,374)"><circle r="24" fill="url(#bl-rose)" class="th" /><use href="#med-shape"  fill="url(#st-rose)"  class="t3" /></g>
+    <g transform="translate(330,428)"><circle r="24" fill="url(#bl-mint)" class="th" /><use href="#med-shape"  fill="url(#st-mint)"  class="t4" /></g>
+    <g transform="translate(258,252)"><use href="#med-shape" fill="url(#st-prism)" class="t2" /></g>
+    <g transform="translate(364,298)"><use href="#med-shape" fill="url(#st-gold)"  class="t1" /></g>
+    <g transform="translate(166,478)"><use href="#med-shape" fill="url(#st-blue)"  class="t5" /></g>
+    <g transform="translate(280,534)"><use href="#med-shape" fill="url(#st-rose)"  class="t3" /></g>
+    <g transform="translate(86,232)"> <use href="#sm-shape"  fill="#1EB89A"        class="t4" /></g>
+    <g transform="translate(104,558)"><use href="#sm-shape"  fill="#F5B324"        class="t2" /></g>
+    <g transform="translate(226,620)"><use href="#sm-shape"  fill="#4285F4"        class="t1" /></g>
+    <g transform="translate(438,258)"><use href="#sm-shape"  fill="#F05482"        class="t5" /></g>
+
+    <g transform="translate(260,798)"><circle r="30" fill="url(#bl-mint)" class="th" /><use href="#glint-x" class="tg" /><use href="#hero-shape" fill="url(#st-mint)" class="t3" /></g>
+    <g transform="translate(164,856)"><circle r="22" fill="url(#bl-gold)" class="th" /><use href="#med-shape" fill="url(#st-gold)" class="t1" /></g>
+    <g transform="translate(82,776)"> <use href="#med-shape" fill="url(#st-rose)"  class="t4" /></g>
+    <g transform="translate(350,882)"><use href="#med-shape" fill="url(#st-blue)"  class="t2" /></g>
+    <g transform="translate(442,812)"><use href="#med-shape" fill="url(#st-prism)" class="t5" /></g>
+    <g transform="translate(124,968)"><use href="#sm-shape"  fill="#F5B324"        class="t3" /></g>
+
+    <!-- Crisp sparkling ambient stardust dots (in-place!) -->
+    <g transform="translate(56,92)">  <circle r="2.6" fill="#F5B324" class="t2" /></g>
+    <g transform="translate(112,346)"><circle r="2.3" fill="#1EB89A" class="t1" /></g>
+    <g transform="translate(58,424)"> <circle r="2.2" fill="#F05482" class="t4" /></g>
+    <g transform="translate(54,668)"> <circle r="2.6" fill="#4285F4" class="t3" /></g>
+    <g transform="translate(396,124)"><circle r="2.3" fill="#F5B324" class="t5" /></g>
+    <g transform="translate(474,398)"><circle r="2.1" fill="#1EB89A" class="t2" /></g>
+    <g transform="translate(392,602)"><circle r="2.4" fill="#F05482" class="t1" /></g>
+    <g transform="translate(502,676)"><circle r="2.0" fill="#4285F4" class="t4" /></g>
+    <g transform="translate(248,956)"><circle r="2.4" fill="#F05482" class="t2" /></g>
+    <g transform="translate(424,970)"><circle r="2.2" fill="#1EB89A" class="t3" /></g>
+    <g transform="translate(384,688)"><circle r="2.4" fill="#4285F4" class="t1" /></g>
+    <g transform="translate(398,678)"><circle r="1.9" fill="#64CCFF" class="t3" /></g>
+    <g transform="translate(406,694)"><circle r="2.1" fill="#F5B324" class="t2" /></g>
+    <g transform="translate(392,704)"><circle r="1.8" fill="#1EB89A" class="t4" /></g>
+    <g transform="translate(414,684)"><circle r="1.8" fill="#F05482" class="t5" /></g>
+  </g>
+
+  <!-- ==================== RIGHT STARRY WING ==================== -->
+  <g mask="url(#wing-mask-r)">
+    <!-- Soft luminous Milky Way nebula wisps -->
+    <g filter="url(#mw-blur)" opacity="0.46">
+      <ellipse cx="1770" cy="230" rx="220" ry="95" transform="rotate(24 1770 230)" fill="#7AD4FF" />
+      <ellipse cx="1660" cy="540" rx="230" ry="88" transform="rotate(30 1660 540)" fill="#CDA2FA" />
+      <ellipse cx="1760" cy="840" rx="220" ry="90" transform="rotate(20 1760 840)" fill="#FBD69C" />
+      <ellipse cx="1600" cy="960" rx="180" ry="70" transform="rotate(14 1600 960)" fill="#F2AFD4" />
+    </g>
+
+    <g fill="none" stroke="#5B6CD0">
+      <circle cx="2000" cy="540" r="460" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="3 7" />
+      <circle cx="2000" cy="540" r="565" stroke-opacity="0.10" stroke-width="0.9" />
+    </g>
+
+    <!-- Lyra Constellation — Soft Feathered Starlight Filaments -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <g filter="url(#line-soft)" stroke="#7B90F2" stroke-opacity="0.22" stroke-width="2.6">
+        <polyline points="1836,136 1742,186 1648,154" />
+        <polygon points="1742,186 1792,282 1696,336 1648,248" />
+      </g>
+      <g stroke="#687CE2" stroke-opacity="0.22" stroke-width="0.85">
+        <polyline points="1836,136 1742,186 1648,154" />
+        <polygon points="1742,186 1792,282 1696,336 1648,248" />
+      </g>
+      <circle cx="1742" cy="186" r="11" stroke="#4285F4" stroke-opacity="0.20" stroke-width="0.8" />
+    </g>
+
+    <!-- Cygnus Constellation — Soft Feathered Starlight Filaments -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <g filter="url(#line-soft)" stroke="#8880EE" stroke-opacity="0.22" stroke-width="2.6">
+        <line x1="1814" y1="454" x2="1564" y2="682" />
+        <polyline points="1548,478 1698,562 1848,668" />
+      </g>
+      <g stroke="#687CE2" stroke-opacity="0.21" stroke-width="0.85">
+        <line x1="1814" y1="454" x2="1564" y2="682" />
+        <polyline points="1548,478 1698,562 1848,668" />
+      </g>
+      <line x1="1696" y1="336" x2="1698" y2="562" stroke="#D9942A" stroke-opacity="0.18" stroke-width="0.85" stroke-dasharray="2 5" />
+      <circle cx="1698" cy="562" r="10" stroke="#F05482" stroke-opacity="0.20" stroke-width="0.8" />
+    </g>
+
+    <!-- Aquila Constellation — Soft Feathered Starlight Filaments -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <polyline filter="url(#line-soft)" points="1532,858 1648,808 1756,858 1846,812" stroke="#7B90F2" stroke-opacity="0.22" stroke-width="2.6" />
+      <polyline points="1532,858 1648,808 1756,858 1846,812" stroke="#687CE2" stroke-opacity="0.21" stroke-width="0.85" />
+      <line x1="1756" y1="858" x2="1712" y2="968" stroke="#687CE2" stroke-opacity="0.20" stroke-width="0.85" />
+      <circle cx="1756" cy="858" r="10.5" stroke="#F5B324" stroke-opacity="0.22" stroke-width="0.8" />
+    </g>
+
+    <!-- VIVID IN-PLACE TWINKLING MULTI-COLOR STARS (Right Wing) -->
+    <g transform="translate(1742,186)"><circle r="34" fill="url(#bl-blue)" class="th" /><use href="#glint-x" class="tg" /><use href="#hero-shape" fill="url(#st-blue)" class="t2" /></g>
+    <g transform="translate(1792,282)"><use href="#med-shape" fill="url(#st-mint)" class="t4" /></g>
+    <g transform="translate(1696,336)"><use href="#med-shape" fill="url(#st-gold)" class="t1" /></g>
+    <g transform="translate(1648,248)"><use href="#sm-shape"  fill="#F05482"       class="t3" /></g>
+    <g transform="translate(1836,136)"><use href="#sm-shape"  fill="#F5B324"       class="t5" /></g>
+    <g transform="translate(1648,154)"><use href="#sm-shape"  fill="#1EB89A"       class="t2" /></g>
+
+    <g transform="translate(1698,562)"><circle r="30" fill="url(#bl-rose)" class="th" /><use href="#glint-x" class="tg" /><use href="#hero-shape" fill="url(#st-rose)" class="t1" /></g>
+    <g transform="translate(1814,454)"><circle r="24" fill="url(#bl-mint)" class="th" /><use href="#med-shape" fill="url(#st-mint)" class="t3" /></g>
+    <g transform="translate(1564,682)"><use href="#med-shape" fill="url(#st-gold)"  class="t4" /></g>
+    <g transform="translate(1548,478)"><use href="#med-shape" fill="url(#st-blue)"  class="t2" /></g>
+    <g transform="translate(1848,668)"><use href="#med-shape" fill="url(#st-prism)" class="t5" /></g>
+
+    <g transform="translate(1756,858)"><circle r="32" fill="url(#bl-gold)" class="th" /><use href="#glint-x" class="tg" /><use href="#hero-shape" fill="url(#st-gold)" class="t3" /></g>
+    <g transform="translate(1648,808)"><use href="#med-shape" fill="url(#st-mint)" class="t1" /></g>
+    <g transform="translate(1532,858)"><use href="#sm-shape"  fill="#F05482"       class="t4" /></g>
+    <g transform="translate(1846,812)"><use href="#sm-shape"  fill="#4285F4"       class="t2" /></g>
+    <g transform="translate(1712,968)"><use href="#sm-shape"  fill="#1EB89A"       class="t5" /></g>
+
+    <g transform="translate(1876,86)"> <circle r="2.5" fill="#F05482" class="t1" /></g>
+    <g transform="translate(1552,108)"><circle r="2.2" fill="#F5B324" class="t3" /></g>
+    <g transform="translate(1478,242)"><circle r="2.1" fill="#1EB89A" class="t2" /></g>
+    <g transform="translate(1868,368)"><circle r="2.4" fill="#4285F4" class="t4" /></g>
+    <g transform="translate(1454,404)"><circle r="2.0" fill="#F05482" class="t5" /></g>
+    <g transform="translate(1612,412)"><circle r="2.2" fill="#F5B324" class="t1" /></g>
+    <g transform="translate(1442,608)"><circle r="2.2" fill="#1EB89A" class="t3" /></g>
+    <g transform="translate(1862,744)"><circle r="2.4" fill="#F5B324" class="t2" /></g>
+    <g transform="translate(1592,954)"><circle r="2.2" fill="#4285F4" class="t4" /></g>
+    <g transform="translate(1842,956)"><circle r="2.5" fill="#F05482" class="t1" /></g>
+    <g transform="translate(1464,762)"><circle r="2.0" fill="#F5B324" class="t5" /></g>
+  </g>
+</svg>

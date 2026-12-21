@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "starlight-gemini-host": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/runtime/mcp-host.js"
+      ]
+    }
+  }
+}

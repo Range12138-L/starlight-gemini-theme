@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4DFFA"/>
+      <stop offset="30%" stop-color="#E8EEFD"/>
+      <stop offset="50%" stop-color="#F6F8FE"/>
+      <stop offset="72%" stop-color="#EAE8FC"/>
+      <stop offset="100%" stop-color="#D9D4F8"/>
+    </linearGradient>
+    <radialGradient id="auroraL" cx="14%" cy="28%" r="42%">
+      <stop offset="0%" stop-color="#89B4FA" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#B9A6FA" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#F6F8FE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auroraR" cx="88%" cy="72%" r="44%">
+      <stop offset="0%" stop-color="#D7A7F9" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#F6B8D2" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F6F8FE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3556EB"/>
+      <stop offset="52%" stop-color="#6B56E6"/>
+      <stop offset="100%" stop-color="#B24E9A"/>
+    </linearGradient>
+    <linearGradient id="meteor1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#64CCFF" stop-opacity="0"/>
+      <stop offset="75%" stop-color="#4D6BFE" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+    </linearGradient>
+    <filter id="softLine" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.6"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="320" rx="24" fill="url(#sky)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#auroraL)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#auroraR)"/>
+  <rect x="1.5" y="1.5" width="1197" height="317" rx="22.5" fill="none" stroke="#4D6BFE" stroke-opacity="0.16" stroke-width="2"/>
+
+  <!-- Left & right soft constellation filaments -->
+  <g stroke="#5D70E8" stroke-opacity="0.24" stroke-width="1.3" fill="none" filter="url(#softLine)">
+    <polyline points="72,96 146,64 218,124 166,216 94,242"/>
+    <polyline points="146,64 166,216"/>
+    <polyline points="972,82 1048,58 1120,122 1068,218 994,248"/>
+    <polyline points="1048,58 1068,218"/>
+  </g>
+
+  <!-- Fleeting meteor streak -->
+  <line x1="250" y1="42" x2="395" y2="96" stroke="url(#meteor1)" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="395" cy="96" r="3.5" fill="#4D6BFE" fill-opacity="0.85"/>
+  <circle cx="395" cy="96" r="1.8" fill="#FFFFFF"/>
+
+  <!-- Multi-color Gemini stars -->
+  <g>
+    <path d="M146,52 L149,61 L158,64 L149,67 L146,76 L143,67 L134,64 L143,61 Z" fill="#F5AF1C"/>
+    <path d="M218,114 L220.5,121.5 L228,124 L220.5,126.5 L218,134 L215.5,126.5 L208,124 L215.5,121.5 Z" fill="#3366F5"/>
+    <path d="M166,207 L168.5,213.5 L175,216 L168.5,218.5 L166,225 L163.5,218.5 L157,216 L163.5,213.5 Z" fill="#F04E80"/>
+    <path d="M94,234 L96,240 L102,242 L96,244 L94,250 L92,244 L86,242 L92,240 Z" fill="#19B596"/>
+    <circle cx="72" cy="96" r="3.2" fill="#7C68FF"/>
+
+    <path d="M1048,46 L1051,55 L1060,58 L1051,61 L1048,70 L1045,61 L1036,58 L1045,55 Z" fill="#64CCFF"/>
+    <path d="M1120,111 L1122.5,119.5 L1131,122 L1122.5,124.5 L1120,133 L1117.5,124.5 L1109,122 L1117.5,119.5 Z" fill="#F5AF1C"/>
+    <path d="M1068,209 L1070.5,215.5 L1077,218 L1070.5,220.5 L1068,227 L1065.5,220.5 L1059,218 L1065.5,215.5 Z" fill="#19B596"/>
+    <path d="M994,240 L996,246 L1002,248 L996,250 L994,256 L992,250 L986,248 L992,246 Z" fill="#F04E80"/>
+    <circle cx="972" cy="82" r="3.4" fill="#7C68FF"/>
+  </g>
+
+  <!-- Center Gemini star emblem -->
+  <g transform="translate(600 84)">
+    <path d="M0,-28 C4,-9 9,-4 28,0 C9,4 4,9 0,28 C-4,9 -9,4 -28,0 C-9,-4 -4,-9 0,-28 Z" fill="url(#titleGrad)"/>
+    <path d="M0,-12 C1.8,-4 4,-1.8 12,0 C4,1.8 1.8,4 0,12 C-1.8,4 -4,1.8 -12,0 C-4,-1.8 -1.8,-4 0,-12 Z" fill="#FFFFFF" fill-opacity="0.9"/>
+  </g>
+
+  <!-- Title & subtitle -->
+  <text x="600" y="168" text-anchor="middle" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="44" font-weight="700" fill="url(#titleGrad)" letter-spacing="1.5">
+    星穹晨雾 · Starlight Gemini Light
+  </text>
+  <text x="600" y="212" text-anchor="middle" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#444C6E" letter-spacing="0.4">
+    Atmospheric Light Starry Theme &amp; Animated Multi-Bone Chibi Gemini-chan Companion for Antigravity
+  </text>
+
+  <!-- Feature pills -->
+  <g transform="translate(600 258)" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="600" text-anchor="middle">
+    <rect x="-360" y="-16" width="166" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.78" stroke="#4D6BFE" stroke-opacity="0.22"/>
+    <text x="-277" y="5" fill="#3556EB">✦ 浅色星穹无缝渐变</text>
+
+    <rect x="-176" y="-16" width="166" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.78" stroke="#7C68FF" stroke-opacity="0.24"/>
+    <text x="-93" y="5" fill="#6D4EC9">☄ 划空流星 &amp; 星尘波纹</text>
+
+    <rect x="8" y="-16" width="166" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.78" stroke="#F04E80" stroke-opacity="0.24"/>
+    <text x="91" y="5" fill="#BD3562">🐱 6 态多骨骼 Q 版宠物</text>
+
+    <rect x="192" y="-16" width="168" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.78" stroke="#19B596" stroke-opacity="0.26"/>
+    <text x="276" y="5" fill="#147D59">⚡ 零依赖 · 兼容 Studio</text>
+  </g>
+</svg>

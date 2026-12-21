@@ -1,0 +1,234 @@
+{
+  "idle": {
+    "eyes": {
+      "lx": 122,
+      "ly": 128,
+      "rx": 175,
+      "ry": 128,
+      "rw": 18,
+      "rh": 14
+    },
+    "bones": [
+      {
+        "id": "tail",
+        "src": "idle_tail.webp",
+        "px": 212,
+        "py": 244
+      },
+      {
+        "id": "leg_l",
+        "src": "idle_leg_l.webp",
+        "px": 113,
+        "py": 248
+      },
+      {
+        "id": "leg_r",
+        "src": "idle_leg_r.webp",
+        "px": 162,
+        "py": 248
+      },
+      {
+        "id": "base",
+        "src": "idle_base.webp",
+        "px": 150,
+        "py": 236
+      },
+      {
+        "id": "ahoge",
+        "src": "idle_ahoge.webp",
+        "px": 144,
+        "py": 43
+      }
+    ]
+  },
+  "typing": {
+    "eyes": {
+      "lx": 124,
+      "ly": 132,
+      "rx": 176,
+      "ry": 132,
+      "rw": 18,
+      "rh": 14
+    },
+    "bones": [
+      {
+        "id": "tail",
+        "src": "typing_tail.webp",
+        "px": 212,
+        "py": 244
+      },
+      {
+        "id": "leg_l",
+        "src": "typing_leg_l.webp",
+        "px": 131,
+        "py": 252
+      },
+      {
+        "id": "leg_r",
+        "src": "typing_leg_r.webp",
+        "px": 179,
+        "py": 252
+      },
+      {
+        "id": "base",
+        "src": "typing_base.webp",
+        "px": 148,
+        "py": 236
+      },
+      {
+        "id": "ahoge",
+        "src": "typing_ahoge.webp",
+        "px": 146,
+        "py": 43
+      },
+      {
+        "id": "hand_l",
+        "src": "typing_hand_l.webp",
+        "px": 102,
+        "py": 208
+      },
+      {
+        "id": "hand_r",
+        "src": "typing_hand_r.webp",
+        "px": 168,
+        "py": 214
+      }
+    ]
+  },
+  "thinking": {
+    "eyes": {
+      "lx": 134,
+      "ly": 124,
+      "rx": 186,
+      "ry": 132,
+      "rw": 18,
+      "rh": 14
+    },
+    "bones": [
+      {
+        "id": "tail",
+        "src": "thinking_tail.webp",
+        "px": 224,
+        "py": 248
+      },
+      {
+        "id": "leg_l",
+        "src": "thinking_leg_l.webp",
+        "px": 120,
+        "py": 250
+      },
+      {
+        "id": "leg_r",
+        "src": "thinking_leg_r.webp",
+        "px": 168,
+        "py": 250
+      },
+      {
+        "id": "base",
+        "src": "thinking_base.webp",
+        "px": 158,
+        "py": 236
+      },
+      {
+        "id": "ahoge",
+        "src": "thinking_ahoge.webp",
+        "px": 156,
+        "py": 38
+      }
+    ]
+  },
+  "sleeping": {
+    "eyes": null,
+    "bones": [
+      {
+        "id": "tail",
+        "src": "sleeping_tail.webp",
+        "px": 228,
+        "py": 258
+      },
+      {
+        "id": "base",
+        "src": "sleeping_base.webp",
+        "px": 156,
+        "py": 252
+      },
+      {
+        "id": "ahoge",
+        "src": "sleeping_ahoge.webp",
+        "px": 116,
+        "py": 63
+      }
+    ]
+  },
+  "happy": {
+    "eyes": null,
+    "bones": [
+      {
+        "id": "leg_l",
+        "src": "happy_leg_l.webp",
+        "px": 141,
+        "py": 254
+      },
+      {
+        "id": "leg_r",
+        "src": "happy_leg_r.webp",
+        "px": 178,
+        "py": 254
+      },
+      {
+        "id": "base",
+        "src": "happy_base.webp",
+        "px": 160,
+        "py": 236
+      },
+      {
+        "id": "ahoge",
+        "src": "happy_ahoge.webp",
+        "px": 150,
+        "py": 38
+      },
+      {
+        "id": "arm_l",
+        "src": "happy_arm_l.webp",
+        "px": 124,
+        "py": 176
+      },
+      {
+        "id": "arm_r",
+        "src": "happy_arm_r.webp",
+        "px": 194,
+        "py": 166
+      }
+    ]
+  },
+  "alert": {
+    "eyes": {
+      "lx": 134,
+      "ly": 146,
+      "rx": 188,
+      "ry": 142,
+      "rw": 18,
+      "rh": 14
+    },
+    "bones": [
+      {
+        "id": "base",
+        "src": "alert_base.webp",
+        "px": 162,
+        "py": 266
+      },
+      {
+        "id": "ahoge",
+        "src": "alert_ahoge.webp",
+        "px": 154,
+        "py": 49
+      },
+      {
+        "id": "arm_wave",
+        "src": "alert_arm_wave.webp",
+        "px": 114,
+        "py": 224
+      }
+    ]
+  }
+}

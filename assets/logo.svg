@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bgOrb" x1="18%" y1="14%" x2="86%" y2="88%">
+      <stop offset="0%" stop-color="#EEF3FF"/>
+      <stop offset="48%" stop-color="#D7DFFB"/>
+      <stop offset="100%" stop-color="#C9C5FA"/>
+    </linearGradient>
+    <linearGradient id="catEar" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9A7DF8"/>
+      <stop offset="100%" stop-color="#6B56D6"/>
+    </linearGradient>
+    <linearGradient id="innerEar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFDCE9"/>
+      <stop offset="100%" stop-color="#F7A9C8"/>
+    </linearGradient>
+    <linearGradient id="geminiStar" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#4CC9FF"/>
+      <stop offset="35%" stop-color="#4D6BFE"/>
+      <stop offset="72%" stop-color="#9B6BFF"/>
+      <stop offset="100%" stop-color="#F46696"/>
+    </linearGradient>
+    <linearGradient id="ringStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4D6BFE" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#8B6BFF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#F5AF1C" stop-opacity="0.72"/>
+    </linearGradient>
+    <filter id="softGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Safe ~10% margin centered emblem (circle radius 92 inside 256x256) -->
+  <g transform="translate(128 134)">
+    <!-- Cat ears peeking above the starlight badge -->
+    <path d="M-64 -58 L-76 -104 Q-78 -110 -71 -107 L-28 -86 Z" fill="url(#catEar)" stroke="#5342B8" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M-57 -64 L-66 -94 L-38 -80 Z" fill="url(#innerEar)"/>
+    <path d="M64 -58 L76 -104 Q78 -110 71 -107 L28 -86 Z" fill="url(#catEar)" stroke="#5342B8" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M57 -64 L66 -94 L38 -80 Z" fill="url(#innerEar)"/>
+
+    <!-- Main pastel starlight orb -->
+    <circle cx="0" cy="0" r="88" fill="url(#bgOrb)" stroke="url(#ringStroke)" stroke-width="6"/>
+    <circle cx="0" cy="0" r="78" fill="none" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="2"/>
+
+    <!-- Subtle constellation arc -->
+    <path d="M-58 26 Q-12 52 50 32" fill="none" stroke="#6E7CEB" stroke-opacity="0.32" stroke-width="2" stroke-dasharray="3 5"/>
+
+    <!-- Central Gemini 4-point prism star -->
+    <g filter="url(#softGlow)">
+      <path d="M0 -56 C7 -18 18 -7 56 0 C18 7 7 18 0 56 C-7 18 -18 7 -56 0 C-18 -7 -7 -18 0 -56 Z"
+            fill="url(#geminiStar)" stroke="#FFFFFF" stroke-width="3.5" stroke-linejoin="round"/>
+      <path d="M0 -24 C3 -8 8 -3 24 0 C8 3 3 8 0 24 C-3 8 -8 3 -24 0 C-8 -3 -3 -8 0 -24 Z"
+            fill="#FFFFFF" fill-opacity="0.82"/>
+    </g>
+
+    <!-- Jewel accent stars -->
+    <path d="M46 -40 C48 -33 50 -31 57 -29 C50 -27 48 -25 46 -18 C44 -25 42 -27 35 -29 C42 -31 44 -33 46 -40 Z"
+          fill="#F5AF1C"/>
+    <path d="M-48 24 C-46 29 -45 30 -40 32 C-45 34 -46 35 -48 40 C-50 35 -51 34 -56 32 C-51 30 -50 29 -48 24 Z"
+          fill="#19B596"/>
+    <circle cx="-46" cy="-34" r="4" fill="#F04E80"/>
+    <circle cx="44" cy="36" r="3.5" fill="#4D6BFE"/>
+  </g>
+</svg>
